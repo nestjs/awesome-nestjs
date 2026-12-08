@@ -103,6 +103,7 @@
 - [Prod Forge](https://github.com/prod-forge/backend) - Production-oriented NestJS service showcasing CI/CD, migrations, observability, and infrastructure, with documented decisions and a step-by-step guide; companion [React and Expo client](https://github.com/prod-forge/frontend) and [Terraform stack](https://github.com/prod-forge/terraform).
 - [Coddy Node.js Course](https://coddy.tech/landing/nodejs) - Interactive course whose last section rebuilds a REST API with controllers, services, DTOs, pipes, guards and interceptors, run in the browser.
 - [Get an OpenAPI spec from NestJS](https://mcpeasy.net/guides/openapi/nestjs) - Step-by-step `@nestjs/swagger` setup with the CLI plugin, exporting openapi.json from /docs-json, and fixes for common problems.
+- [Cloudflare Turnstile in NestJS with a captcha guard](https://www.halit.org/posts/cloudflare-turnstile-nestjs) - Rendering the widget, verifying the token in a guard, Cloudflare's test keys and moving from reCAPTCHA.
 
 #### Examples
 
