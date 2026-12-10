@@ -344,6 +344,7 @@
 - ![](https://img.shields.io/github/stars/abinnovision/nestjs-commons.svg?style=flat-square) [`@abinnovision/nestjs-healthz`](https://github.com/abinnovision/nestjs-commons/tree/main/packages/healthz) - Self-mounting health check module with cross-module attestor discovery and Kubernetes-style probes.
 - ![](https://img.shields.io/github/stars/eleven-labs/nest-profiler.svg?style=flat-square) [`@eleven-labs/nest-profiler`](https://github.com/eleven-labs/nest-profiler) - Symfony Web Profiler-inspired devtools panel to inspect requests, logs, exceptions, database queries and performance spans in real time, through an extensible collector architecture.
 - ![](https://img.shields.io/github/stars/mogretici/nestlens.svg?style=flat-square) [`nestlens`](https://github.com/mogretici/nestlens) - Laravel Telescope-inspired debugging dashboard that records requests, queries, exceptions, logs, GraphQL operations, jobs, cache and more, with zero-config setup and an MCP server for coding agents.
+- ![](https://img.shields.io/github/stars/PVRLabs/statlite.svg?style=flat-square) [`StatLite`](https://github.com/PVRLabs/statlite) - Lightweight, self-hosted monitoring for NestJS applications using Express or Fastify, with historical metrics and alerts without running Prometheus or Grafana.
 
 #### Internationalization (i18n)
 
