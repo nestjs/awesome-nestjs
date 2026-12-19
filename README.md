@@ -367,7 +367,9 @@
 - ![](https://img.shields.io/github/stars/iamolegga/nestjs-session.svg?style=flat-square) [`nestjs-session`](https://github.com/iamolegga/nestjs-session) - Idiomatic Session Module for NestJS. Built on top of [express-session](https://npm.im/express-session).
 - ![](https://img.shields.io/github/stars/lokicoule/nestjs-cognito.svg?style=flat-square) [`@nestjs-cognito/auth`](https://github.com/Lokicoule/nestjs-cognito) - Complete AWS Cognito authentication and authorization solution for NestJS. Supports REST, GraphQL, WebSocket with JWT verification, guards, decorators and testing utilities.
 
-- ![](https://img.shields.io/github/stars/thallesp/nestjs-better-auth.svg?style=flat-square) [`@thallesp/nestjs-better-auth`](https://github.com/thallesp/nestjs-better-auth) - Better Auth integration for NestJS.#### Reliability
+- ![](https://img.shields.io/github/stars/thallesp/nestjs-better-auth.svg?style=flat-square) [`@thallesp/nestjs-better-auth`](https://github.com/thallesp/nestjs-better-auth) - Better Auth integration for NestJS.
+
+#### Reliability
 
 - ![](https://img.shields.io/github/stars/SocketSomeone/nestjs-resilience.svg?style=flat-square) [`nestjs-resilience`](https://github.com/SocketSomeone/nestjs-resilience) - A module for improving the reliability and fault-tolerance of your NestJS applications.
 - ![](https://img.shields.io/github/stars/hienngm/nestjs-graceful-shutdown.svg?style=flat-square) [`nestjs-graceful-shutdown`](https://github.com/hienngm/nestjs-graceful-shutdown) - A powerful package for gracefully shutting down NestJS applications.
