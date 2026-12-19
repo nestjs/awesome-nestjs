@@ -291,6 +291,7 @@
 - ![](https://img.shields.io/github/stars/ts-oas/nest-openapi.svg?style=flat-square) [`@nest-openapi/mcp`](https://github.com/ts-oas/nest-openapi) - Spec-driven Model Context Protocol (MCP) server for exposing OpenAPI operations as AI tools. ([Documentation](https://nest-openapi.github.io/mcp/))
 - ![](https://img.shields.io/github/stars/silkweave/silkweave.svg?style=flat-square) [`@silkweave/nestjs`](https://github.com/silkweave/silkweave/tree/master/packages/nestjs) - Expose existing controllers as Model Context Protocol (MCP) tools with a single `@Mcp()` decorator, reflecting tool schemas from route, param, and DTO metadata.
 - ![](https://img.shields.io/github/stars/middleapi/orpc.svg?style=flat-square) [`@orpc/nest`](https://github.com/middleapi/orpc/tree/main/packages/nest) - Implement typesafe oRPC contracts in controllers, with end-to-end typed clients and OpenAPI generation.
+- ![](https://img.shields.io/github/stars/rapi-doc/RapiDoc.svg?style=flat-square) [`@rapidoc/nestjs`](https://github.com/rapi-doc/RapiDoc/tree/master/packages/rapidoc-nestjs) - Interactive OpenAPI reference with a console to try requests, set up with the same call as `SwaggerModule.setup` on the Express or Fastify adapter.
 
 #### Middleware
 
