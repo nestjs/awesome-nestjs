@@ -107,6 +107,7 @@
 
 #### Examples
 
+- [Mockatoo NestJS Passport example](https://github.com/mockatoo/examples/tree/main/nestjs-passport) - Test NestJS OAuth sign-in locally and in CI with `@nestjs/passport`, `passport-github2`, and `passport-google-oauth20`.
 - [SystemCraft](https://github.com/CSenshi/system-craft) - A collection of backend system design implementations using NestJS + Nx.
 - [ChatServer](https://github.com/Pinedo11/nestDemo-ChatServer) - Server side of Chat App implemented using NestJS.
 - [Domain Driven Design - Library](https://github.com/Sikora00/ddd-by-examples-library-nestjs) - Example of an application that follows Domain Driven Design.
