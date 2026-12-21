@@ -135,6 +135,7 @@
 - [OpenReceive NestJS Starter](https://github.com/OpenReceive/openreceive/tree/master/examples/nestjs-starter) - One-product shop that takes Bitcoin Lightning payments into your own wallet, with orders and payment attempts in PostgreSQL through TypeORM.
 - [HTTP/3 with FastifyAdapter](https://github.com/currentspace/http3/tree/main/examples/nestjs) - Serve a NestJS application over HTTP/3 with HTTP/2 fallback on the same port.
 - [Reylo with PostgreSQL](https://github.com/reylosql/reylo/tree/main/examples/nestjs) - Import `.sql` files in a service using `pg`, with inferred parameter and result types.
+- [File uploads with Encore](https://github.com/encoredev/examples/tree/cloud-sdk/services/typescript-nestjs) - Store uploaded notes in a private bucket, count words in a Pub/Sub subscriber and save the results in PostgreSQL.
 
 #### Boilerplate
 
